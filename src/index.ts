@@ -1,11 +1,11 @@
 // write a express server that serves a "Hello, World!" message at the root endpoint
-import express from 'express';
+import express from "express";
 
 const app = express();
 const port = 3000;
-app.use(express.json()); 
-app.get('/', (req, res) => {
-  res.send('Hello, World!');
+app.use(express.json());
+app.get("/", (req, res) => {
+  res.send("Hello, World!");
 });
 
 app.listen(port, () => {
